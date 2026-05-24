@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Platón PAU — Entrenador Total Adrián</title>
+<style>
+:root{
+  --navy:#17365d;
+  --blue:#dce8f7;
+  --light:#f4f7fb;
+  --green:#e8f6ec;
+  --red:#ffe7e7;
+  --yellow:#fff4cc;
+  --border:#c6d3e3;
+  --text:#172033;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:linear-gradient(180deg,#eef4fb,#f8fafc);
+  margin:0;
+  color:var(--text);
+  line-height:1.55;
+}
+header{
+  background:linear-gradient(135deg,#17365d,#295987);
+  color:white;
+  padding:28px 18px;
+  text-align:center;
+  box-shadow:0 4px 18px rgba(0,0,0,.18);
+}
+header h1{margin:0;font-size:32px;letter-spacing:.3px}
+header p{margin:8px 0 0;font-size:17px}
+.container{
+  width:94%;
+  max-width:1180px;
+  margin:auto;
+  padding:22px 0 40px;
+}
+.nav{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(244,247,251,.96);
+  padding:10px;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+.nav a{
+  background:var(--navy);
+  color:white;
+  text-decoration:none;
+  padding:8px 12px;
+  border-radius:999px;
+  font-weight:bold;
+  font-size:14px;
+}
+.card{
+  background:var(--white);
+  border:1px solid #d6e0ec;
+  border-radius:18px;
+  box-shadow:0 6px 18px rgba(23,54,93,.10);
+  padding:22px;
+  margin:20px 0;
+}
+.card h2{
+  color:var(--navy);
+  border-bottom:3px solid var(--blue);
+  padding-bottom:10px;
+  margin-top:0;
+  font-size:27px;
+}
+h3{color:#254b77;margin-bottom:8px}
+details{
+  background:#edf4fb;
+  border:1px solid #d9e5f2;
+  border-radius:14px;
+  padding:13px;
+  margin:13px 0;
+}
+summary{
+  font-weight:bold;
+  cursor:pointer;
+  font-size:18px;
+  color:#102c4f;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  margin:12px 0;
+  background:white;
+}
+th,td{
+  border:1px solid var(--border);
+  padding:10px;
+  text-align:left;
+  vertical-align:top;
+}
+th{background:#dce8f7;color:#0f2b4d}
+button{
+  background:var(--navy);
+  color:white;
+  border:none;
+  border-radius:10px;
+  padding:9px 14px;
+  margin:5px 4px;
+  cursor:pointer;
+  font-weight:bold;
+  box-shadow:0 2px 5px rgba(0,0,0,.12);
+}
+button:hover{background:#295987}
+textarea,input{
+  width:100%;
+  border:1px solid #aeb9c6;
+  border-radius:10px;
+  padding:12px;
+  margin:8px 0 12px;
+  font-size:15px;
+  background:white;
+}
+textarea{min-height:110px}
+.box{
+  padding:13px;
+  border-radius:12px;
+  margin:10px 0;
+}
+.good{background:var(--green);border-left:6px solid #178a3a}
+.bad{background:var(--red);border-left:6px solid #b30000}
+.warn{background:var(--yellow);border-left:6px solid #d4a100}
+.model{background:#fff8dc;border-left:6px solid #9b7b00}
+.info{background:#eaf2ff;border-left:6px solid #2d5f99}
+.hidden{display:none}
+.flex{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:13px;
+}
+.badge{
+  display:inline-block;
+  background:#edf4fb;
+  border:1px solid #c8d6e6;
+  border-radius:999px;
+  padding:5px 10px;
+  margin:3px;
+  font-weight:bold;
+}
+.section-title{
+  background:#17365d;
+  color:white;
+  padding:10px 14px;
+  border-radius:12px;
+  margin:18px 0 10px;
+}
+textarea.large{min-height:180px}
+@media(max-width:700px){
+  header h1{font-size:24px}
+  .card{padding:15px}
+  summary{font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>PLATÓN PAU — ENTRENADOR TOTAL</h1>
+<p>Comprender · Memorizar · Relacionar · Esquematizar · Redactar · Corregir · Repetir</p>
+</header>
+
+<div class="nav">
+<a href="#ruta">Ruta 1 día</a>
+<a href="#conceptos">Conceptos</a>
+<a href="#fedon">Texto 1</a>
+<a href="#republica">Texto 2</a>
+<a href="#simulacro">Simulacro</a>
+<a href="#panico">Modo pánico</a>
+</div>
+
+<div class="container">
+
+<section id="ruta" class="card">
+<h2>1. Ruta rápida para 1 día</h2>
+<table>
+<tr><th>Paso</th><th>Qué hace Adrián</th><th>Objetivo</th></tr>
+<tr><td>1</td><td>Comprender con ejemplos</td><td>Que deje de verlo abstracto</td></tr>
+<tr><td>2</td><td>Memorizar conceptos obligatorios</td><td>Usar vocabulario de la profesora</td></tr>
+<tr><td>3</td><td>Relacionar con ejercicios</td><td>Unir texto + teoría</td></tr>
+<tr><td>4</td><td>Esquema antes de redactar</td><td>No bloquearse</td></tr>
+<tr><td>5</td><td>Redactar por partes</td><td>Aprender a escribir</td></tr>
+<tr><td>6</td><td>Simulacro por texto</td><td>Preparar examen real</td></tr>
+</table>
+<div class="warn"><b>Regla de oro:</b> primero esquema, después redacción. Si falla, vuelve a escribir.</div>
+</section>
+
+<section class="card">
+<h2>2. Orden fijo del comentario</h2>
+<table>
+<tr><th>Cuestión</th><th>Qué pide</th><th>Orden interno</th></tr>
+<tr><td>1a</td><td>Explicar el texto y el problema filosófico</td><td>Introducción → Problema → Ideas → Ejemplo → Conclusión</td></tr>
+<tr><td>2a</td><td>Relacionar con la filosofía de Platón</td><td>Ontología → Epistemología → Antropología → Ética/Política → Conclusión</td></tr>
+<tr><td>3a</td><td>Comparar con otro filósofo</td><td>Platón → Aristóteles → Diferencias → Ejemplo → Conclusión</td></tr>
+</table>
+</section>
+
+<section id="conceptos" class="card">
+<h2>3. Conceptos obligatorios</h2>
+<div class="flex">
+<div class="box good"><b>Doxa</b><br>Opinión basada en los sentidos. Es quedarse en apariencias.</div>
+<div class="box good"><b>Episteme</b><br>Conocimiento verdadero mediante la razón.</div>
+<div class="box good"><b>Anamnesis</b><br>Aprender es recordar lo que el alma ya conocía.</div>
+<div class="box good"><b>Idea del Bien</b><br>Idea suprema. Permite conocer la verdad.</div>
+<div class="box good"><b>Mundo sensible</b><br>Mundo material, cambiante e imperfecto.</div>
+<div class="box good"><b>Mundo inteligible</b><br>Mundo de Ideas perfectas y eternas.</div>
+</div>
+
+<details>
+<summary>Comprender con ejemplos humanos</summary>
+<table>
+<tr><th>Situación fácil</th><th>Concepto</th><th>Por qué</th></tr>
+<tr><td>Creer que alguien es perfecto porque sale bien en redes</td><td>Doxa</td><td>te quedas en apariencias</td></tr>
+<tr><td>Investigar y buscar la verdad</td><td>Episteme</td><td>usas la razón</td></tr>
+<tr><td>Dos maderos parecen iguales, pero no lo son del todo</td><td>Ideas</td><td>entiendes una igualdad perfecta</td></tr>
+<tr><td>“Esto me suena, como si ya lo supiera”</td><td>Anamnesis</td><td>aprender es recordar</td></tr>
+<tr><td>El sol permite ver</td><td>Bien</td><td>el Bien permite conocer</td></tr>
+</table>
+</details>
+
+<details>
+<summary>Verdadero / Falso por concepto</summary>
+<div class="box info">Responde y lee la explicación. Esto sirve para comprender, no solo memorizar.</div>
+
+<h3>Doxa</h3>
+<table>
+<tr><th>Frase</th><th>Respuesta</th><th>Explicación</th></tr>
+<tr><td>La doxa es opinión basada en los sentidos.</td><td><button onclick="vf(this,true,'La doxa se basa en lo sensible y puede quedarse en apariencias.')">V</button><button onclick="vf(this,false,'Es verdadero: doxa = opinión sensible.')">F</button></td><td class="exp"></td></tr>
+<tr><td>La doxa es conocimiento perfecto.</td><td><button onclick="vf(this,false,'Es falso: el conocimiento verdadero es episteme.')">V</button><button onclick="vf(this,true,'Correcto: doxa no es conocimiento seguro.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Creer solo lo que parece bonito es doxa.</td><td><button onclick="vf(this,true,'Correcto: es quedarse en apariencia.')">V</button><button onclick="vf(this,false,'Es verdadero: apariencia = doxa.')">F</button></td><td class="exp"></td></tr>
+<tr><td>La doxa se relaciona con mundo sensible.</td><td><button onclick="vf(this,true,'Correcto: sentidos y mundo sensible van unidos.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Platón cree que basta con doxa para llegar a la verdad.</td><td><button onclick="vf(this,false,'Falso: hay que llegar a episteme.')">V</button><button onclick="vf(this,true,'Correcto: la doxa no basta.')">F</button></td><td class="exp"></td></tr>
+</table>
+
+<h3>Episteme</h3>
+<table>
+<tr><th>Frase</th><th>Respuesta</th><th>Explicación</th></tr>
+<tr><td>Episteme es conocimiento verdadero.</td><td><button onclick="vf(this,true,'Correcto: es verdad racional.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Episteme se basa solo en apariencias.</td><td><button onclick="vf(this,false,'Falso: eso sería doxa.')">V</button><button onclick="vf(this,true,'Correcto: episteme usa la razón.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Conocer Ideas pertenece a episteme.</td><td><button onclick="vf(this,true,'Correcto: Ideas se conocen con razón.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Episteme es inferior a doxa.</td><td><button onclick="vf(this,false,'Falso: episteme es superior.')">V</button><button onclick="vf(this,true,'Correcto.')">F</button></td><td class="exp"></td></tr>
+<tr><td>La razón ayuda a llegar a episteme.</td><td><button onclick="vf(this,true,'Correcto: razón → verdad.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+</table>
+
+<h3>Anamnesis</h3>
+<table>
+<tr><th>Frase</th><th>Respuesta</th><th>Explicación</th></tr>
+<tr><td>Anamnesis significa aprender es recordar.</td><td><button onclick="vf(this,true,'Correcto: definición clave.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>El alma ya conocía las Ideas antes de nacer.</td><td><button onclick="vf(this,true,'Correcto: por eso puede recordar.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Anamnesis significa olvidar para siempre.</td><td><button onclick="vf(this,false,'Falso: significa recordar.')">V</button><button onclick="vf(this,true,'Correcto.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Ver cosas imperfectas puede ayudar a recordar Ideas.</td><td><button onclick="vf(this,true,'Correcto: los objetos despiertan el recuerdo.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>La anamnesis no tiene relación con el Fedón.</td><td><button onclick="vf(this,false,'Falso: es clave en el Fedón.')">V</button><button onclick="vf(this,true,'Correcto.')">F</button></td><td class="exp"></td></tr>
+</table>
+
+<h3>Idea del Bien</h3>
+<table>
+<tr><th>Frase</th><th>Respuesta</th><th>Explicación</th></tr>
+<tr><td>El Bien es la Idea suprema.</td><td><button onclick="vf(this,true,'Correcto: está por encima de las demás Ideas.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>El sol y el Bien son exactamente lo mismo.</td><td><button onclick="vf(this,false,'Falso: el sol es una comparación.')">V</button><button onclick="vf(this,true,'Correcto: no son lo mismo.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Igual que el sol permite ver, el Bien permite conocer.</td><td><button onclick="vf(this,true,'Correcto: frase clave.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+<tr><td>El Bien no tiene relación con la política.</td><td><button onclick="vf(this,false,'Falso: el gobernante debe conocer el Bien.')">V</button><button onclick="vf(this,true,'Correcto.')">F</button></td><td class="exp"></td></tr>
+<tr><td>Quien conoce el Bien puede gobernar mejor.</td><td><button onclick="vf(this,true,'Correcto: por eso gobierna el filósofo.')">V</button><button onclick="vf(this,false,'Es verdadero.')">F</button></td><td class="exp"></td></tr>
+</table>
+</details>
+</section>
+
+<section class="card">
+<h2>4. Relacionar rápido</h2>
+<p>Escribe: doxa, episteme, anamnesis, Ideas o Bien.</p>
+<label>Solo me fijo en lo que parece bonito →</label>
+<input id="u1"><button onclick="check('u1','doxa')">Comprobar</button><span id="u1ok"></span>
+<label>Busco la verdad con la razón →</label>
+<input id="u2"><button onclick="check('u2','episteme')">Comprobar</button><span id="u2ok"></span>
+<label>Aprender es recordar →</label>
+<input id="u3"><button onclick="check('u3','anamnesis')">Comprobar</button><span id="u3ok"></span>
+<label>Existe una igualdad perfecta →</label>
+<input id="u4"><button onclick="check('u4','ideas')">Comprobar</button><span id="u4ok"></span>
+<label>La Idea más importante, como el sol →</label>
+<input id="u5"><button onclick="check('u5','bien')">Comprobar</button><span id="u5ok"></span>
+</section>
+
+<section id="fedon" class="card">
+<h2>5. TEXTO 1 — FEDÓN</h2>
+<div class="warn"><b>Idea central:</b> maderos y piedras → igualdad imperfecta → “lo igual en sí” → Ideas → anamnesis.</div>
+
+<details open>
+<summary>Comprender el texto</summary>
+<table>
+<tr><th>Texto</th><th>Significado fácil</th></tr>
+<tr><td>Maderos y piedras parecen iguales</td><td>las cosas materiales parecen perfectas, pero no lo son</td></tr>
+<tr><td>Lo igual en sí</td><td>igualdad perfecta</td></tr>
+<tr><td>Recordar</td><td>anamnesis</td></tr>
+<tr><td>Sentidos</td><td>pueden engañar</td></tr>
+<tr><td>Razón</td><td>permite conocer la verdad</td></tr>
+</table>
+</details>
+
+<details>
+<summary>Modelo cuestión 1a</summary>
+<div class="box model">
+El fragmento de texto que nos disponemos a comentar pertenece al <i>Fedón</i> de Platón, diálogo de la época de madurez de este filósofo griego de los siglos V y IV a.C. El problema principal es explicar cómo podemos conocer cosas perfectas si vivimos rodeados de cosas imperfectas.<br><br>
+Platón usa el ejemplo de los maderos y las piedras. Dos maderos pueden parecer iguales, pero nunca son exactamente idénticos. Por eso afirma que existe “lo igual en sí”, una igualdad perfecta que pertenece al mundo de las Ideas.<br><br>
+Además, los sentidos pueden engañarnos, porque solo muestran cosas imperfectas. El verdadero conocimiento se alcanza mediante la razón. Finalmente aparece la anamnesis: el alma ya conocía las Ideas antes de nacer y aprender consiste en recordar.
+</div>
+</details>
+
+<details>
+<summary>Plantilla cuestión 2a</summary>
+<table>
+<tr><th>Parte</th><th>Qué decir</th></tr>
+<tr><td>Ontología</td><td>mundo sensible / mundo inteligible</td></tr>
+<tr><td>Epistemología</td><td>doxa / episteme / anamnesis</td></tr>
+<tr><td>Antropología</td><td>cuerpo y alma; alma inmortal</td></tr>
+<tr><td>Ética y política</td><td>filósofo gobierna porque conoce verdad y Bien</td></tr>
+</table>
+</details>
+
+<details>
+<summary>Cuestión 3a: Platón vs Aristóteles</summary>
+<table>
+<tr><th>Si fuese Platón</th><th>Si fuese Aristóteles</th></tr>
+<tr><td>Existe una mesa perfecta</td><td>Estudia esta mesa real</td></tr>
+<tr><td>La verdad está en las Ideas</td><td>Empieza mirando las cosas</td></tr>
+<tr><td>Los sentidos engañan</td><td>Los sentidos son el inicio del conocimiento</td></tr>
+</table>
+</details>
+</section>
+
+<section id="republica" class="card">
+<h2>6. TEXTO 2 — REPÚBLICA</h2>
+<div class="warn"><b>Idea central:</b> Bien → Idea suprema → sol → verdad → conocimiento → filósofo gobierna.</div>
+
+<details open>
+<summary>Comprender el texto</summary>
+<table>
+<tr><th>Texto</th><th>Significado fácil</th></tr>
+<tr><td>Idea del Bien</td><td>Idea más importante</td></tr>
+<tr><td>Sol</td><td>comparación para explicar el Bien</td></tr>
+<tr><td>Luz</td><td>verdad</td></tr>
+<tr><td>Vista</td><td>inteligencia</td></tr>
+<tr><td>Filósofo</td><td>debe gobernar porque conoce el Bien</td></tr>
+</table>
+</details>
+
+<details>
+<summary>Modelo cuestión 1a</summary>
+<div class="box model">
+El fragmento de texto que nos disponemos a comentar pertenece al libro VI de <i>La República</i> de Platón, diálogo de la época de madurez de este filósofo griego de los siglos V y IV a.C. En este texto Platón reflexiona sobre la Idea del Bien y sobre el conocimiento verdadero.<br><br>
+El problema principal es explicar qué es el Bien y por qué es tan importante. Platón afirma que la Idea del Bien es la Idea suprema y que permite conocer la verdad.<br><br>
+Para explicarlo utiliza la comparación del sol. Igual que el sol permite ver los objetos, la Idea del Bien permite conocer las Ideas. Por tanto, el verdadero conocimiento se alcanza mediante la razón y el ascenso hacia el Bien.
+</div>
+</details>
+
+<details>
+<summary>Tabla Sol / Bien</summary>
+<table>
+<tr><th>Mundo visible</th><th>Mundo inteligible</th></tr>
+<tr><td>sol</td><td>Idea del Bien</td></tr>
+<tr><td>luz</td><td>verdad</td></tr>
+<tr><td>vista</td><td>inteligencia</td></tr>
+</table>
+</details>
+
+<details>
+<summary>Símil de la línea</summary>
+<table>
+<tr><th>Realidad</th><th>Conocimiento</th></tr>
+<tr><td>imágenes</td><td>imaginación</td></tr>
+<tr><td>objetos materiales</td><td>creencia</td></tr>
+<tr><td>matemáticas</td><td>pensamiento</td></tr>
+<tr><td>Ideas</td><td>inteligencia</td></tr>
+</table>
+</details>
+</section>
+
+<section class="card">
+<h2>7. Redacción por partes con modelo y corrección</h2>
+
+<details open>
+<summary>Practicar introducción</summary>
+<textarea id="introTxt" placeholder="El fragmento de texto que nos disponemos a comentar pertenece..."></textarea>
+<button onclick="modelo('introMod')">Ver modelo</button>
+<button onclick="evaluar('introTxt','introOut',['fragmento','platón'])">Corregir</button>
+<button onclick="limpiar('introTxt','introOut')">Volver a escribir</button>
+<div id="introOut"></div>
+<div id="introMod" class="hidden box model">Modelo: El fragmento de texto que nos disponemos a comentar pertenece a la filosofía de Platón, filósofo griego de los siglos V y IV a.C.</div>
+</details>
+
+<details>
+<summary>Practicar problema filosófico</summary>
+<textarea id="probTxt" placeholder="El problema principal es..."></textarea>
+<button onclick="modelo('probMod')">Ver modelo</button>
+<button onclick="evaluar('probTxt','probOut',['problema'])">Corregir</button>
+<button onclick="limpiar('probTxt','probOut')">Volver a escribir</button>
+<div id="probOut"></div>
+<div id="probMod" class="hidden box model">Modelo Fedón: El problema principal es explicar cómo podemos conocer cosas perfectas si vivimos rodeados de cosas imperfectas.<br>Modelo República: El problema principal es explicar qué es el Bien y por qué permite conocer la verdad.</div>
+</details>
+
+<details>
+<summary>Practicar comparación</summary>
+<textarea id="compTxt" placeholder="Platón piensa..., Aristóteles piensa..."></textarea>
+<button onclick="modelo('compMod')">Ver modelo</button>
+<button onclick="evaluar('compTxt','compOut',['platón','aristóteles','ideas','cosas'])">Corregir</button>
+<button onclick="limpiar('compTxt','compOut')">Volver a escribir</button>
+<div id="compOut"></div>
+<div id="compMod" class="hidden box model">Modelo: Platón piensa que las Ideas existen separadas de las cosas materiales. Aristóteles, en cambio, cree que las características están dentro de las propias cosas.</div>
+</details>
+</section>
+
+<section id="simulacro" class="card">
+<h2>8. Simulacro guiado por textos</h2>
+<div class="warn"><b>Objetivo:</b> escribir por partes, comprobar, corregir y repetir.</div>
+<button onclick="startTimer(15)">15 min</button>
+<button onclick="startTimer(30)">30 min</button>
+<button onclick="startTimer(60)">1 hora</button>
+<h3 id="timer"></h3>
+
+<div class="section-title">SIMULACRO TEXTO 1 — FEDÓN</div>
+
+<details open>
+<summary>Paso 1: Introducción Fedón</summary>
+<textarea id="sf1" placeholder="El fragmento pertenece al Fedón..."></textarea>
+<button onclick="modelo('sf1m')">Ver modelo</button>
+<button onclick="evaluar('sf1','sf1o',['fedón','platón'])">Corregir</button>
+<button onclick="limpiar('sf1','sf1o')">Volver a escribir</button>
+<div id="sf1o"></div>
+<div id="sf1m" class="hidden box model">El fragmento pertenece al <i>Fedón</i> de Platón, diálogo de la época de madurez de este filósofo griego.</div>
+</details>
+
+<details>
+<summary>Paso 2: Problema Fedón</summary>
+<textarea id="sf2" placeholder="El problema principal es..."></textarea>
+<button onclick="modelo('sf2m')">Ver modelo</button>
+<button onclick="evaluar('sf2','sf2o',['perfectas','imperfectas','conocer'])">Corregir</button>
+<button onclick="limpiar('sf2','sf2o')">Volver a escribir</button>
+<div id="sf2o"></div>
+<div id="sf2m" class="hidden box model">El problema principal es explicar cómo podemos conocer cosas perfectas si vivimos rodeados de cosas imperfectas.</div>
+</details>
+
+<details>
+<summary>Paso 3: Ideas Fedón</summary>
+<textarea id="sf3" placeholder="maderos → igualdad imperfecta → ..."></textarea>
+<button onclick="modelo('sf3m')">Ver modelo</button>
+<button onclick="evaluar('sf3','sf3o',['maderos','igual','ideas','anamnesis'])">Corregir</button>
+<button onclick="limpiar('sf3','sf3o')">Volver a escribir</button>
+<div id="sf3o"></div>
+<div id="sf3m" class="hidden box model">Maderos y piedras → parecen iguales, pero no lo son → existe “lo igual en sí” → Ideas perfectas → anamnesis.</div>
+</details>
+
+<details>
+<summary>Paso 4: Redacción completa Fedón</summary>
+<textarea class="large" id="sf4" placeholder="Introducción + problema + ideas + conclusión"></textarea>
+<button onclick="modelo('sf4m')">Ver modelo</button>
+<button onclick="evaluar('sf4','sf4o',['fedón','maderos','igual','ideas','razón','anamnesis'])">Corregir</button>
+<button onclick="limpiar('sf4','sf4o')">Volver a escribir</button>
+<div id="sf4o"></div>
+<div id="sf4m" class="hidden box model">El fragmento pertenece al <i>Fedón</i> de Platón. El problema es cómo conocer cosas perfectas en un mundo imperfecto. Platón usa los maderos y las piedras para explicar que las cosas parecen iguales, pero no lo son. Por eso existe “lo igual en sí”, una Idea perfecta. Los sentidos engañan y la razón permite conocer la verdad. Finalmente, la anamnesis explica que aprender es recordar.</div>
+</details>
+
+<div class="section-title">SIMULACRO TEXTO 2 — REPÚBLICA</div>
+
+<details open>
+<summary>Paso 1: Introducción República</summary>
+<textarea id="sr1" placeholder="El fragmento pertenece al libro VI de La República..."></textarea>
+<button onclick="modelo('sr1m')">Ver modelo</button>
+<button onclick="evaluar('sr1','sr1o',['república','platón'])">Corregir</button>
+<button onclick="limpiar('sr1','sr1o')">Volver a escribir</button>
+<div id="sr1o"></div>
+<div id="sr1m" class="hidden box model">El fragmento pertenece al libro VI de <i>La República</i> de Platón, diálogo de la época de madurez de este filósofo griego.</div>
+</details>
+
+<details>
+<summary>Paso 2: Problema República</summary>
+<textarea id="sr2" placeholder="El problema principal es..."></textarea>
+<button onclick="modelo('sr2m')">Ver modelo</button>
+<button onclick="evaluar('sr2','sr2o',['bien','verdad','conocer'])">Corregir</button>
+<button onclick="limpiar('sr2','sr2o')">Volver a escribir</button>
+<div id="sr2o"></div>
+<div id="sr2m" class="hidden box model">El problema principal es explicar qué es el Bien y por qué permite conocer la verdad.</div>
+</details>
+
+<details>
+<summary>Paso 3: Sol y Bien</summary>
+<textarea id="sr3" placeholder="Igual que el sol..., la Idea del Bien..."></textarea>
+<button onclick="modelo('sr3m')">Ver modelo</button>
+<button onclick="evaluar('sr3','sr3o',['sol','bien','ver','conocer','verdad'])">Corregir</button>
+<button onclick="limpiar('sr3','sr3o')">Volver a escribir</button>
+<div id="sr3o"></div>
+<div id="sr3m" class="hidden box model">Igual que el sol permite ver los objetos, la Idea del Bien permite conocer la verdad.</div>
+</details>
+
+<details>
+<summary>Paso 4: Línea dividida</summary>
+<textarea id="sr4" placeholder="imágenes → imaginación / objetos → creencia..."></textarea>
+<button onclick="modelo('sr4m')">Ver modelo</button>
+<button onclick="evaluar('sr4','sr4o',['imágenes','creencia','ideas','inteligencia'])">Corregir</button>
+<button onclick="limpiar('sr4','sr4o')">Volver a escribir</button>
+<div id="sr4o"></div>
+<div id="sr4m" class="hidden box model">Imágenes → imaginación; objetos materiales → creencia; matemáticas → pensamiento; Ideas → inteligencia.</div>
+</details>
+
+<details>
+<summary>Paso 5: Redacción completa República</summary>
+<textarea class="large" id="sr5" placeholder="Introducción + problema + Bien + sol + línea + conclusión"></textarea>
+<button onclick="modelo('sr5m')">Ver modelo</button>
+<button onclick="evaluar('sr5','sr5o',['república','bien','sol','verdad','razón'])">Corregir</button>
+<button onclick="limpiar('sr5','sr5o')">Volver a escribir</button>
+<div id="sr5o"></div>
+<div id="sr5m" class="hidden box model">El fragmento pertenece al libro VI de <i>La República</i> de Platón. El problema es explicar qué es el Bien y por qué permite conocer la verdad. Platón afirma que el Bien es la Idea suprema. Lo compara con el sol: igual que el sol permite ver, el Bien permite conocer. Además, distingue grados de conocimiento hasta llegar a las Ideas. Por tanto, el verdadero conocimiento se alcanza mediante la razón.</div>
+</details>
+
+<details>
+<summary>Modo examen real sin ayudas</summary>
+<div class="box good">Ahora escribe sin modelos. Primero Texto 1 o Texto 2. Después revisa con checklist.</div>
+<textarea class="large" placeholder="Comentario completo sin ayudas..."></textarea>
+</details>
+</section>
+
+<section class="card">
+<h2>9. Checklist antes de entregar</h2>
+<label><input type="checkbox"> He puesto introducción.</label><br>
+<label><input type="checkbox"> He explicado el problema filosófico.</label><br>
+<label><input type="checkbox"> He usado ejemplos del texto.</label><br>
+<label><input type="checkbox"> He separado 1a, 2a y 3a.</label><br>
+<label><input type="checkbox"> He usado conceptos: doxa, episteme, Ideas, Bien o anamnesis.</label><br>
+<label><input type="checkbox"> He comparado con Aristóteles.</label><br>
+<label><input type="checkbox"> He puesto conclusión.</label>
+</section>
+
+<section id="panico" class="card warn">
+<h2>10. Modo pánico — 10 minutos</h2>
+<ul>
+<li>1a = explico el texto.</li>
+<li>2a = cuento la filosofía de Platón en orden.</li>
+<li>3a = comparo con Aristóteles.</li>
+<li>Doxa = opinión.</li>
+<li>Episteme = verdad.</li>
+<li>Anamnesis = recordar.</li>
+<li>Bien = Idea suprema.</li>
+<li>Platón = Ideas perfectas.</li>
+<li>Aristóteles = cosas reales.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>11. Vídeos recomendados para buscar</h2>
+<table>
+<tr><th>Concepto</th><th>Buscar en YouTube</th></tr>
+<tr><td>Teoría de las Ideas</td><td>“Teoría de las Ideas Platón fácil”</td></tr>
+<tr><td>Idea del Bien</td><td>“Idea del Bien Platón fácil”</td></tr>
+<tr><td>Mito de la caverna</td><td>“Mito de la caverna animado”</td></tr>
+<tr><td>Platón vs Aristóteles</td><td>“Platón vs Aristóteles fácil”</td></tr>
+<tr><td>PAU</td><td>“Comentario Platón Selectividad”</td></tr>
+</table>
+</section>
+
+</div>
+
+<script>
+function show(id){document.getElementById(id).classList.toggle('hidden');}
+function modelo(id){document.getElementById(id).classList.toggle('hidden');}
+function limpiar(txt,out){
+  document.getElementById(txt).value='';
+  document.getElementById(out).innerHTML='';
+}
+function normalize(s){
+  return s.toLowerCase()
+  .normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")
+  .replace(/[.,;:¿?¡!]/g," ");
+}
+function check(inputId, answer){
+  const val=normalize(document.getElementById(inputId).value);
+  const ans=normalize(answer);
+  const out=document.getElementById(inputId+'ok');
+  if(val.includes(ans)){
+    out.innerHTML='  Correcto';
+    out.style.color='green';
+  }else{
+    out.innerHTML='  Repítelo: la respuesta es '+answer;
+    out.style.color='red';
+  }
+}
+function evaluar(txtId,outId,keywords){
+  const text=normalize(document.getElementById(txtId).value);
+  const out=document.getElementById(outId);
+  let missing=[];
+  keywords.forEach(k=>{
+    if(!text.includes(normalize(k))) missing.push(k);
+  });
+  if(text.length<50){
+    out.innerHTML='<div class="bad"><b>Muy corto.</b> Vuelve a escribir con más contenido. Usa el modelo si lo necesitas.</div>';
+    return;
+  }
+  if(missing.length===0){
+    out.innerHTML='<div class="good"><b>Bien.</b> Tiene las ideas clave. Ahora intenta escribirlo otra vez sin mirar el modelo.</div>';
+  }else{
+    out.innerHTML='<div class="bad"><b>Faltan ideas clave:</b> '+missing.join(', ')+'.<br>Vuelve a escribir incluyendo esas palabras.</div>';
+  }
+}
+function vf(btn, correct, msg){
+  const row = btn.closest('tr');
+  const exp = row.querySelector('.exp');
+  if(correct){
+    exp.innerHTML = '<div class="good"><b>Correcto.</b> '+msg+'</div>';
+  }else{
+    exp.innerHTML = '<div class="bad"><b>Revisa.</b> '+msg+'</div>';
+  }
+}
+let interval;
+function startTimer(minutes){
+  clearInterval(interval);
+  let time=minutes*60;
+  const timer=document.getElementById('timer');
+  interval=setInterval(()=>{
+    let m=Math.floor(time/60);
+    let s=time%60;
+    timer.innerHTML=m+':'+(s<10?'0'+s:s);
+    time--;
+    if(time<0){
+      clearInterval(interval);
+      timer.innerHTML='Tiempo terminado';
+    }
+  },1000);
+}
+</script>
+</body>
+</html>
